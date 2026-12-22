@@ -1,0 +1,37 @@
+Tarnished Companion - License
+
+Copyright (c) 2026 Paul Ambrusch. All rights reserved.
+
+Tarnished Companion is free to use, but it is not open source. "The app" below means the program,
+its code, its own texts, data and images, and its name and logo.
+
+You may, free of charge:
+- download, install and use the app on as many of your own devices as you like,
+- make backup copies for yourself,
+- share the pictures and build files that you make with the app, also in videos and streams.
+
+You may not, without my written permission:
+- copy, change or reuse the app or parts of it in other software or on websites,
+- upload it anywhere else, pass it on or bundle it (please link to https://tarnishedcompanion.com),
+- sell it, rent it or charge for access to it,
+- decompile or reverse engineer it, or remove this notice.
+
+Rights that the law gives you and that cannot be excluded stay untouched, for example the ones on
+backup copies and on making programs work together (sections 40d and 40e of the Austrian Copyright
+Act).
+
+The app is made in my free time and given away as it is. I can't promise that it is free of faults
+or fits every purpose. Please keep backups of your save files. I am liable for damage caused by
+intent or gross negligence, for injury to people, and wherever else the law does not allow liability
+to be excluded. Otherwise I am not liable.
+
+Parts made by others keep their own licenses. They are listed in the app under Settings > Open-source
+licenses.
+
+Elden Ring and its contents belong to FromSoftware and Bandai Namco. This license gives no rights to
+them. The app is fan-made and not affiliated with or endorsed by either company.
+
+Austrian law applies. If you are a consumer, the protective rules of the country you live in also
+apply.
+
+Contact: https://tarnishedcompanion.com/contact
